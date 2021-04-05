@@ -1,0 +1,1 @@
+In this project I am going to be working on data from the paper: [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”, by Thrash et al.](https://mbio.asm.org/content/8/5/e01017-17)
