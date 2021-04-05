@@ -1,1 +1,3 @@
-In this project I am going to be working on data from the paper: [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”, by Thrash et al.](https://mbio.asm.org/content/8/5/e01017-17)
+In this course project I am going to be working on data from the paper: [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”, by Thrash et al.](https://mbio.asm.org/content/8/5/e01017-17)
+
+The aims of the project are to determine the bacterioplankton lineages present in the Northern Gulf of Mexico “Dead Zone” using metagenomic data and the metabolic roles of these lineages using metatranscriptomic data.
