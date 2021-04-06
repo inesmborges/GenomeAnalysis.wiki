@@ -5,8 +5,6 @@ The aims of the project are to determine the bacterioplankton lineages present i
 ## Workflow
 ![image](https://www.dropbox.com/s/1qa6jv6prcvpzrx/genome_analysis_workflow.png?raw=1)
 
-## Pipeline
-
 | Analysis                    | Program      | Time   |
 |-----------------------------|--------------|--------|
 | Reads quality control       | FastQC       | 15 min |
@@ -18,7 +16,7 @@ The aims of the project are to determine the bacterioplankton lineages present i
 | Phylogenetic reconstruction | PhyloPhlan   | 6 h    |
 | Annotation                  | Prokka       | 1 h    |
 | RNA mapping                 | BWA          | 4-6 h  |
-| Expression analysis         | HTSeq/DESeq2 | 4-6 h  |
+| Expression analysis         | HTSeq/DESeq2 |        |
 
 ## Checkpoints
 
