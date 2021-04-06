@@ -5,6 +5,9 @@ The aims of the project are to determine the bacterioplankton lineages present i
 ## Workflow
 ![image](https://www.dropbox.com/s/1qa6jv6prcvpzrx/genome_analysis_workflow.png?raw=1)
 
+
+## Analysis runtime estimations
+
 | Analysis                    | Program      | Time   |
 |-----------------------------|--------------|--------|
 | Reads quality control       | FastQC       | 15 min |
@@ -17,6 +20,13 @@ The aims of the project are to determine the bacterioplankton lineages present i
 | Annotation                  | Prokka       | 1 h    |
 | RNA mapping                 | BWA          | 4-6 h  |
 | Expression analysis         | HTSeq/DESeq2 |        |
+
+## Data organization
+
+The project in divided in 3 main folders:
+* A code folder, where all the code used in the project is stored
+* A results folder, where the outputs of the various tools are kept, divided into subfolders according to the step/program used
+* A raw data folder, with links to the original data files
 
 ## Checkpoints
 
