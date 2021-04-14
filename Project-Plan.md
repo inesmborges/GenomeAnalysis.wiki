@@ -33,7 +33,7 @@ The project in divided in 3 main folders:
 | Day   | Analysis                            | Done |
 |-------|-------------------------------------|------|
 | 6/4   | Project planning                    | x    |
-| 15/4  | Assembly                            |      |
+| 15/4  | Assembly                            | x    |
 | 20/4  | Binning                             |      |
 | 28/4  | Bin quality assessment + annotation |      |
 | 29/4  | RNA Mapping                         |      |
