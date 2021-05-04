@@ -35,6 +35,6 @@ The project in divided in 3 main folders:
 | 6/4   | Project planning                    | x    |
 | 15/4  | Assembly                            | x    |
 | 20/4  | Binning                             | x    |
-| 28/4  | Bin quality assessment + annotation |      |
+| 28/4  | Bin quality assessment + annotation | x    |
 | 29/4  | RNA Mapping                         |      |
 | 4/5   | Phylogeny                           |      |
